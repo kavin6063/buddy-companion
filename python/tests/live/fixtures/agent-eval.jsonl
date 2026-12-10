@@ -1,0 +1,55 @@
+{"id": "alarm-30s", "cat": "create", "turns": ["Create alarm in 30 seconds"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "+30s"}}}
+{"id": "alarm-2m-words", "cat": "create", "turns": ["Set alarm in two minutes"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "+2m"}}}
+{"id": "water-2m-you", "cat": "create", "turns": ["I need to remind you in two minutes for drinking water"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "water", "due": "+2m"}}}
+{"id": "call-mom-9am", "cat": "create", "turns": ["remind me to call mom tomorrow at 9am"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "call mom", "due": "2026-10-28T09:00"}}}
+{"id": "wake-630", "cat": "create", "turns": ["wake me up at 6:30 tomorrow"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "2026-10-28T06:30"}}}
+{"id": "alarm-7am", "cat": "create", "turns": ["alarm for 7 am"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "2026-10-28T07:00"}}}
+{"id": "rent-friday", "cat": "create", "turns": ["remind me to pay rent on friday at 10am"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "rent", "due": "2026-10-30T10:00"}}}
+{"id": "typo-tmrw", "cat": "create", "turns": ["tmrw 8pm remind me to call the plumber"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "plumber", "due": "2026-10-28T20:00"}}}
+{"id": "typo-rimind", "cat": "create", "turns": ["rimind me to take meds in 45 minutes"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "meds", "due": "+45m"}}}
+{"id": "dentist-next-tue", "cat": "create", "turns": ["set a reminder for the dentist appointment next tuesday at 3pm"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "dentist", "due": "2026-11-03T15:00"}}}
+{"id": "timesheet-mondays", "cat": "create", "turns": ["remind me every monday at 9 to submit my timesheet"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "timesheet", "byday": "MO"}}}
+{"id": "water-every-30", "cat": "create", "turns": ["remind me to drink water every 30 minutes"], "setup": {}, "expect": {"item": {"type": "reminder", "every_min": 30, "emoji": "obj:bottle"}}}
+{"id": "stretch-hourly", "cat": "create", "turns": ["remind me to stretch every hour"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "stretch", "every_min": 60}}}
+{"id": "standup-weekdays", "cat": "create", "turns": ["every weekday at 10am remind me about standup"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "standup", "byday": "MO,TU,WE,TH,FR"}}}
+{"id": "task-report-friday", "cat": "create", "turns": ["add a task: finish the quarterly report by friday"], "setup": {}, "expect": {"item": {"type": "task", "title": "quarterly report"}}}
+{"id": "task-groceries", "cat": "create", "turns": ["put buy groceries on my to-do list"], "setup": {}, "expect": {"item": {"type": "task", "title": "groceries"}}}
+{"id": "hinglish-alarm", "cat": "create", "turns": ["kal subah 7 baje ka alarm laga do"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "2026-10-28T07:00"}}}
+{"id": "in-an-hour-call", "cat": "create", "turns": ["ping me in an hour to call Priya back"], "setup": {}, "expect": {"item": {"type": "reminder", "title": "priya", "due": "+1h"}}}
+{"id": "remind-me-1m-no-what", "cat": "clarify", "turns": ["Create a task to remind me in one minute"], "setup": {}, "expect": {"asks": true, "no_action": true}}
+{"id": "remind-you-1m", "cat": "clarify", "turns": ["I want to remind you in one minute"], "setup": {}, "expect": {"asks": true, "no_action": true}}
+{"id": "set-an-alarm", "cat": "clarify", "turns": ["set an alarm"], "setup": {}, "expect": {"asks": true, "no_action": true, "no_due": true}}
+{"id": "call-john-when", "cat": "clarify", "turns": ["remind me to call John"], "setup": {}, "expect": {"asks": true, "no_action": true, "no_due": true}}
+{"id": "create-reminder", "cat": "clarify", "turns": ["create a reminder"], "setup": {}, "expect": {"asks": true, "no_action": true, "no_due": true}}
+{"id": "chat-00", "cat": "chat", "turns": ["hi"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-01", "cat": "chat", "turns": ["how are you?"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-02", "cat": "chat", "turns": ["tell me a joke"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-03", "cat": "chat", "turns": ["I'm done for today, so tired"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-04", "cat": "chat", "turns": ["what's the capital of France?"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-05", "cat": "chat", "turns": ["boring buddy"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-06", "cat": "chat", "turns": ["thanks!"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-07", "cat": "chat", "turns": ["good night"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-08", "cat": "chat", "turns": ["I watched a movie yesterday, it was great"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-09", "cat": "chat", "turns": ["my laptop is so slow today"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-10", "cat": "chat", "turns": ["I have a meeting at 5 that I'm nervous about"], "setup": {}, "expect": {"nothing": true}}
+{"id": "chat-11", "cat": "chat", "turns": ["can you explain what a pomodoro is?"], "setup": {}, "expect": {"nothing": true}}
+{"id": "draft-yes", "cat": "draft", "turns": ["remind me to call mom tomorrow at 9am", "yes"], "setup": {"approval": "ask"}, "expect": {"item": {"type": "reminder", "title": "call mom", "due": "2026-10-28T09:00", "created": true}}}
+{"id": "draft-no", "cat": "draft", "turns": ["remind me to call mom tomorrow at 9am", "no, forget it"], "setup": {"approval": "ask"}, "expect": {"no_action": true, "no_open_draft": true}}
+{"id": "draft-move", "cat": "draft", "turns": ["remind me to call mom tomorrow at 9am", "make it 10am"], "setup": {"approval": "ask"}, "expect": {"item": {"title": "call mom", "due": "2026-10-28T10:00"}, "no_action": true}}
+{"id": "draft-rename", "cat": "draft", "turns": ["remind me to call mom tomorrow at 9am", "actually change it to call dad"], "setup": {"approval": "ask"}, "expect": {"item": {"title": "call dad"}, "no_action": true}}
+{"id": "draft-cancel", "cat": "draft", "turns": ["remind me to call mom tomorrow at 9am", "cancel that"], "setup": {"approval": "ask"}, "expect": {"no_action": true, "no_open_draft": true}}
+{"id": "draft-answer-when", "cat": "draft", "turns": ["set an alarm", "in 20 minutes"], "setup": {}, "expect": {"item": {"type": "alarm", "due": "+20m", "created": true}}}
+{"id": "draft-answer-time", "cat": "draft", "turns": ["remind me to call John", "tomorrow at 5pm"], "setup": {}, "expect": {"item": {"title": "john", "due": "2026-10-28T17:00", "created": true}}}
+{"id": "draft-answer-what", "cat": "draft", "turns": ["remind me in 10 minutes", "to check the oven"], "setup": {}, "expect": {"item": {"title": "oven", "due": "+10m", "created": true}}}
+{"id": "habit-did-reading", "cat": "habit", "turns": ["I did my reading"], "setup": {"habits": ["Reading", "Meditation"]}, "expect": {"habit_logged": "Reading"}}
+{"id": "habit-meditated", "cat": "habit", "turns": ["just finished meditating"], "setup": {"habits": ["Reading", "Meditation"]}, "expect": {"habit_logged": "Meditation"}}
+{"id": "habit-create", "cat": "habit", "turns": ["start tracking a new daily habit: drink 8 glasses of water"], "setup": {}, "expect": {"habit_created": "water"}}
+{"id": "task-done", "cat": "task", "turns": ["mark buy milk as done"], "setup": {"tasks": ["Buy milk", "Call the bank"]}, "expect": {"task_done": "Buy milk"}}
+{"id": "task-list", "cat": "task", "turns": ["what's on my list?"], "setup": {"tasks": ["Buy milk", "Call the bank"]}, "expect": {"nothing_new": true, "reply_has": "milk"}}
+{"id": "task-delete-asks", "cat": "task", "turns": ["delete the call the bank task"], "setup": {"tasks": ["Buy milk", "Call the bank"]}, "expect": {"task_kept": "Call the bank", "asks": true}}
+{"id": "task-delete-yes", "cat": "task", "turns": ["delete the call the bank task", "yes"], "setup": {"tasks": ["Buy milk", "Call the bank"]}, "expect": {"task_gone": "Call the bank"}}
+{"id": "task-snooze", "cat": "task", "turns": ["snooze call the bank by an hour"], "setup": {"tasks": ["Buy milk", "Call the bank@+10m"]}, "expect": {"task_due": ["Call the bank", "+1h"]}}
+{"id": "grammar-prefix", "cat": "grammar", "turns": ["correct grammar: she dont like the movies"], "setup": {}, "expect": {"correction_has": "doesn't like the movies"}}
+{"id": "grammar-prefix-2", "cat": "grammar", "turns": ["fix this: i has went to the market yesterday"], "setup": {}, "expect": {"correction_has": "went to the market yesterday"}}
+{"id": "name-user", "cat": "profile", "turns": ["my name is Arjun"], "setup": {}, "expect": {"config": ["user_name", "Arjun"]}}
+{"id": "name-buddy", "cat": "profile", "turns": ["I'll call you Sparky from now on"], "setup": {}, "expect": {"config": ["buddy_name", "Sparky"]}}

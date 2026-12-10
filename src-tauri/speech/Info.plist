@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Embedded into the speech-helper binary so macOS can ask for (and remember) its permissions. -->
+  <key>CFBundleIdentifier</key>
+  <string>io.github.kavin6063.buddy.speech-helper</string>
+  <key>CFBundleName</key>
+  <string>Buddy Speech</string>
+  <key>CFBundleVersion</key>
+  <string>1</string>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Buddy listens to your voice so you can set reminders and alarms by speaking.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>Buddy turns your speech into text on this Mac to understand voice commands.</string>
+</dict>
+</plist>

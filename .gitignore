@@ -1,0 +1,21 @@
+node_modules
+dist
+src-tauri/target
+src-tauri/gen
+.DS_Store
+.serena/
+
+src-tauri/binaries
+# live model benchmark output (python)
+python/tests/live/.results/
+
+# Python build output (PyInstaller too: python/build, python/dist)
+python/build/
+python/dist/
+__pycache__/
+*.pyc
+.venv/
+.ruff_cache/
+.mypy_cache/
+.pytest_cache/
+.claude/

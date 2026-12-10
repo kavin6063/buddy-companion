@@ -1,0 +1,135 @@
+/*
+ * Design tokens + Tailwind entry.
+ * Raw theme variables live in :root (classic suit) and are overridden per suit via html[data-suit];
+ * @theme inline maps them to Tailwind tokens, so utilities like bg-panel / text-brand re-theme with the suit.
+ */
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+/* ---------- spider-hero dark comic theme ---------- */
+:root {
+  --bg: #0d0f1e;
+  --panel: #161a2e;
+  --panel-2: #1f2440;
+  --text: #f2f3fa;
+  --muted: #9aa0bf;
+  --line: #2c3256;
+  --ink: #0a0a0a;
+  --red: #e23636;
+  --red-deep: #9e1b2c;
+  --blue: #2a5bd7;
+  --accent: var(--red);
+  --accent-2: var(--blue);
+  --accent-ink: #ffffff;
+  --good: #3fd28b;
+  --warn: #ff5a5a;
+  --violet: #8b7dff;
+  --balloon: #fdfdf7;
+  --balloon-text: #111114;
+  --radius: 10px;
+  --shadow: 0 10px 30px rgba(0, 0, 0, 0.45);
+  --pop: 4px 4px 0 var(--ink);
+  --pop-accent: 4px 4px 0 var(--accent);
+  --comic: "Bangers", "Impact", system-ui, sans-serif;
+  --web: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='520' height='520' viewBox='0 0 520 520' fill='none' stroke='%23ffffff' stroke-width='1.2'%3E%3Cg opacity='.07'%3E%3Cpath d='M0 0L520 520M0 0L520 260M0 0L260 520M0 0L520 90M0 0L90 520'/%3E%3Cpath d='M0 120Q60 90 85 85Q100 50 120 0'/%3E%3Cpath d='M0 230Q110 180 160 160Q185 95 230 0'/%3E%3Cpath d='M0 350Q160 280 240 240Q275 140 350 0'/%3E%3Cpath d='M0 470Q220 380 320 320Q370 190 470 0'/%3E%3C/g%3E%3C/svg%3E");
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", system-ui, sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  color-scheme: dark;
+}
+/* noir suit: red on black, no blue */
+html[data-suit="noir"] {
+  --bg: #0b0b0e;
+  --panel: #141418;
+  --panel-2: #1d1d23;
+  --line: #2c2c35;
+  --accent-2: #ff7a7a;
+  --violet: #ff6b6b;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-panel: var(--panel);
+  --color-panel-2: var(--panel-2);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-fg: var(--text);
+  --color-muted: var(--muted);
+  --color-brand: var(--accent);
+  --color-brand-2: var(--accent-2);
+  --color-brand-deep: var(--red-deep);
+  --color-good: var(--good);
+  --color-warn: var(--warn);
+  --color-violet: var(--violet);
+  --color-water: #60c4ff;
+  --color-balloon: var(--balloon);
+  --color-balloon-fg: var(--balloon-text);
+  --color-balloon-2: #ecedf5;
+  --color-balloon-muted: #6b6b78;
+  --font-comic: var(--comic);
+  --radius-card: var(--radius);
+  --shadow-pop: var(--pop);
+  --shadow-pop-brand: var(--pop-accent);
+  --shadow-pop-sm: 2px 2px 0 var(--ink);
+  --animate-pop: pop 0.16s steps(3);
+  --animate-blink: blink 1s steps(2) infinite;
+  --animate-tab-in: tab-in 0.22s ease-out;
+  --animate-snore: snore 3.6s ease-out infinite;
+  @keyframes tab-in {
+    from { transform: translateY(8px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  @keyframes pop {
+    from { transform: scale(0.85); opacity: 0; }
+    to { transform: scale(1); opacity: 1; }
+  }
+  @keyframes snore {
+    0% { transform: translate(0, 0) scale(0.4); opacity: 0; }
+    15% { opacity: 1; }
+    75% { opacity: 1; }
+    100% { transform: translate(14px, -26px) scale(1.5); opacity: 0; }
+  }
+  @keyframes blink {
+    50% { opacity: 0.2; }
+  }
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    background: var(--bg);
+  }
+  ::selection {
+    background: var(--accent);
+    color: white;
+  }
+  :focus-visible {
+    outline: 3px solid var(--accent-2);
+    outline-offset: 2px;
+  }
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: none;
+  }
+  /* the overlay window is a transparent canvas */
+  html.overlay,
+  html.overlay body {
+    background: transparent !important;
+    overflow: hidden;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}

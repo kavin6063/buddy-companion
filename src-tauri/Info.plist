@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <!-- Merged into the app bundle by Tauri. Voice input runs in the speech-helper sidecar, whose permission prompts are attributed to Buddy. -->
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Buddy listens to your voice so you can set reminders and alarms by speaking.</string>
+  <key>NSSpeechRecognitionUsageDescription</key>
+  <string>Buddy turns your speech into text on this Mac to understand voice commands.</string>
+  <!-- Music detection (opt-in in Settings → Audio) asks Spotify / Music only for their player state. -->
+  <key>NSAppleEventsUsageDescription</key>
+  <string>Buddy checks whether Spotify or Music is playing so it can dance along. It never reads your songs or playlists.</string>
+</dict>
+</plist>

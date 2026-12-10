@@ -1,0 +1,2 @@
+-- Reserved: version 13 shipped as the reading companion's schema in 2.1.0. The feature is gone, so this slot creates
+-- nothing; it only keeps the numbering, so a database already at version 13 still runs 014, which removes what it left.

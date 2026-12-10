@@ -1,0 +1,59 @@
+#!/bin/sh
+# Buddy global pre-push hook (installed by scripts/install-git-hook.sh).
+#
+# Git has no post-push hook, so this runs BEFORE the push. It forks a background watcher that waits until the
+# remote-tracking ref reaches the pushed commit (only true after a successful push) and then appends one JSON line
+# to $BUDDY_HOME/inbox/git-push.jsonl, which the Buddy app turns into a cheer. A failed push never matches and the
+# watcher quietly gives up. Any pre-push hook of the repo itself is chained so husky-style setups keep working.
+
+BUDDY_HOME="${BUDDY_HOME:-$HOME/.buddy}"
+remote="$1"
+input="$(cat)"
+
+# --- chain the repo's own hook (core.hooksPath hides it from git) ---
+common="$(git rev-parse --git-common-dir 2>/dev/null)"
+repo_hook="$common/hooks/pre-push"
+self="$(cd "$(dirname "$0")" 2>/dev/null && pwd)/$(basename "$0")"
+if [ -n "$common" ] && [ -x "$repo_hook" ]; then
+  other="$(cd "$(dirname "$repo_hook")" 2>/dev/null && pwd)/$(basename "$repo_hook")"
+  if [ "$other" != "$self" ]; then
+    printf '%s\n' "$input" | "$repo_hook" "$@" || exit $?
+  fi
+fi
+
+json_escape() { printf '%s' "$1" | sed -e 's/\\/\\\\/g' -e 's/"/\\"/g' | tr -d '\n\r\t'; }
+
+top="$(git rev-parse --show-toplevel 2>/dev/null)"
+repo="$(basename "${top:-$PWD}")"
+inbox="$BUDDY_HOME/inbox"
+zero="0000000000000000000000000000000000000000"
+
+printf '%s\n' "$input" | while read -r local_ref local_sha remote_ref remote_sha; do
+  [ -z "$local_sha" ] && continue
+  [ "$local_sha" = "$zero" ] && continue # branch delete: nothing to celebrate
+  case "$remote_ref" in refs/heads/*) branch="${remote_ref#refs/heads/}" ;; *) continue ;; esac
+
+  if [ "$remote_sha" = "$zero" ]; then
+    commits="$(git rev-list --count "$local_sha" --not --remotes="$remote" 2>/dev/null)"
+  else
+    commits="$(git rev-list --count "$remote_sha..$local_sha" 2>/dev/null)"
+  fi
+  case "$commits" in '' | *[!0-9]*) commits=1 ;; esac
+  [ "$commits" -lt 1 ] && commits=1
+
+  (
+    i=0
+    while [ "$i" -lt 120 ]; do
+      sleep 0.5
+      [ "$(git rev-parse "refs/remotes/$remote/$branch" 2>/dev/null)" = "$local_sha" ] && {
+        mkdir -p "$inbox" 2>/dev/null
+        printf '{"repo":"%s","branch":"%s","remote":"%s","commits":%s}\n' \
+          "$(json_escape "$repo")" "$(json_escape "$branch")" "$(json_escape "$remote")" "$commits" >>"$inbox/git-push.jsonl"
+        exit 0
+      }
+      i=$((i + 1))
+    done
+  ) </dev/null >/dev/null 2>&1 &
+done
+
+exit 0

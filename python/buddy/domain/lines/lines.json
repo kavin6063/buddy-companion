@@ -1,0 +1,1026 @@
+[
+ {
+  "id": "morning-001",
+  "ctx": "morning",
+  "text": "Morning, {name}! Ready when you are."
+ },
+ {
+  "id": "morning-002",
+  "ctx": "morning",
+  "text": "New day, fresh list."
+ },
+ {
+  "id": "morning-003",
+  "ctx": "morning",
+  "text": "Good morning! Coffee first?"
+ },
+ {
+  "id": "morning-004",
+  "ctx": "morning",
+  "text": "Rise and shine, {name}."
+ },
+ {
+  "id": "morning-005",
+  "ctx": "morning",
+  "text": "Morning! I saved you a spot on the screen."
+ },
+ {
+  "id": "morning-006",
+  "ctx": "morning",
+  "text": "Hey {name}, the day just started. No rush."
+ },
+ {
+  "id": "morning-007",
+  "ctx": "morning",
+  "text": "Good morning! Let's take it one thing at a time."
+ },
+ {
+  "id": "morning-008",
+  "ctx": "morning",
+  "text": "Morning! I stretched already, your turn."
+ },
+ {
+  "id": "morning-009",
+  "ctx": "morning",
+  "text": "Bright and early, {name}? Nice."
+ },
+ {
+  "id": "morning-010",
+  "ctx": "morning",
+  "text": "Hello, morning person! ☀️"
+ },
+ {
+  "id": "afternoon-001",
+  "ctx": "afternoon",
+  "text": "Afternoon already? Time flies."
+ },
+ {
+  "id": "afternoon-002",
+  "ctx": "afternoon",
+  "text": "How's the day treating you, {name}?"
+ },
+ {
+  "id": "afternoon-003",
+  "ctx": "afternoon",
+  "text": "Stretch break soon?"
+ },
+ {
+  "id": "afternoon-004",
+  "ctx": "afternoon",
+  "text": "Afternoon check: water, then onwards."
+ },
+ {
+  "id": "afternoon-005",
+  "ctx": "afternoon",
+  "text": "Halfway through the day, {name}. Going well?"
+ },
+ {
+  "id": "afternoon-006",
+  "ctx": "afternoon",
+  "text": "Post-lunch slump? I believe in you."
+ },
+ {
+  "id": "afternoon-007",
+  "ctx": "afternoon",
+  "text": "The afternoon is all yours."
+ },
+ {
+  "id": "afternoon-008",
+  "ctx": "afternoon",
+  "text": "Good afternoon! I'm still hanging around."
+ },
+ {
+  "id": "evening-001",
+  "ctx": "evening",
+  "text": "Evening, {name}. Nice work today."
+ },
+ {
+  "id": "evening-002",
+  "ctx": "evening",
+  "text": "Winding down time?"
+ },
+ {
+  "id": "evening-003",
+  "ctx": "evening",
+  "text": "The day's almost done."
+ },
+ {
+  "id": "evening-004",
+  "ctx": "evening",
+  "text": "Good evening! Anything left on your mind?"
+ },
+ {
+  "id": "evening-005",
+  "ctx": "evening",
+  "text": "Evening already. You made it, {name}."
+ },
+ {
+  "id": "evening-006",
+  "ctx": "evening",
+  "text": "Time to slow down a little?"
+ },
+ {
+  "id": "evening-007",
+  "ctx": "evening",
+  "text": "Evening glow mode: on. 🌙"
+ },
+ {
+  "id": "evening-008",
+  "ctx": "evening",
+  "text": "Hey {name}, the hard part of the day is behind you."
+ },
+ {
+  "id": "late-night-001",
+  "ctx": "late-night",
+  "text": "It's late, {name}. Sleep is productive too."
+ },
+ {
+  "id": "late-night-002",
+  "ctx": "late-night",
+  "text": "Tomorrow-you will thank you for resting."
+ },
+ {
+  "id": "late-night-003",
+  "ctx": "late-night",
+  "text": "I'll be here tomorrow, go rest."
+ },
+ {
+  "id": "late-night-004",
+  "ctx": "late-night",
+  "text": "Night owl mode, {name}?"
+ },
+ {
+  "id": "late-night-005",
+  "ctx": "late-night",
+  "text": "The stars are out. So is my yawn."
+ },
+ {
+  "id": "late-night-006",
+  "ctx": "late-night",
+  "text": "Late one tonight. Be kind to yourself."
+ },
+ {
+  "id": "late-night-007",
+  "ctx": "late-night",
+  "text": "Still up? I'll keep you company."
+ },
+ {
+  "id": "late-night-008",
+  "ctx": "late-night",
+  "text": "Don't forget: bed is also a place."
+ },
+ {
+  "id": "idle.return-001",
+  "ctx": "idle.return",
+  "text": "Welcome back, {name}!"
+ },
+ {
+  "id": "idle.return-002",
+  "ctx": "idle.return",
+  "text": "There you are. I missed you a little."
+ },
+ {
+  "id": "idle.return-003",
+  "ctx": "idle.return",
+  "text": "Back already? I just got comfy."
+ },
+ {
+  "id": "idle.return-004",
+  "ctx": "idle.return",
+  "text": "Hey, you're back!"
+ },
+ {
+  "id": "idle.return-005",
+  "ctx": "idle.return",
+  "text": "Welcome back! Where were we?"
+ },
+ {
+  "id": "idle.return-006",
+  "ctx": "idle.return",
+  "text": "Oh hi, {name}! Good break?"
+ },
+ {
+  "id": "idle.return-007",
+  "ctx": "idle.return",
+  "text": "You're back! I kept your screen warm."
+ },
+ {
+  "id": "idle.return-008",
+  "ctx": "idle.return",
+  "text": "Missed you, {name}."
+ },
+ {
+  "id": "idle.return-009",
+  "ctx": "idle.return",
+  "text": "Back in action!"
+ },
+ {
+  "id": "idle.return-010",
+  "ctx": "idle.return",
+  "text": "Hello again! Ready when you are."
+ },
+ {
+  "id": "task.completed-001",
+  "ctx": "task.completed",
+  "text": "Nice one, {name}! One less thing.",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-002",
+  "ctx": "task.completed",
+  "text": "Done! Look at you go."
+ },
+ {
+  "id": "task.completed-003",
+  "ctx": "task.completed",
+  "text": "Checked off. I'm doing a little dance.",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-004",
+  "ctx": "task.completed",
+  "text": "Another one down."
+ },
+ {
+  "id": "task.completed-005",
+  "ctx": "task.completed",
+  "text": "Ta-da! Task complete.",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-006",
+  "ctx": "task.completed",
+  "text": "That's how it's done, {name}."
+ },
+ {
+  "id": "task.completed-007",
+  "ctx": "task.completed",
+  "text": "Crossed off! Feels good, right?",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-008",
+  "ctx": "task.completed",
+  "text": "One more win for today. 🎉"
+ },
+ {
+  "id": "task.completed-009",
+  "ctx": "task.completed",
+  "text": "Smooth. What's next?",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-010",
+  "ctx": "task.completed",
+  "text": "Boom, done."
+ },
+ {
+  "id": "task.completed-011",
+  "ctx": "task.completed",
+  "text": "You're on a roll, {name}!",
+  "anim": "cheer"
+ },
+ {
+  "id": "task.completed-012",
+  "ctx": "task.completed",
+  "text": "Done and dusted."
+ },
+ {
+  "id": "click-001",
+  "ctx": "click",
+  "text": "Hehe, that tickles!"
+ },
+ {
+  "id": "click-002",
+  "ctx": "click",
+  "text": "Yes? I'm listening."
+ },
+ {
+  "id": "click-003",
+  "ctx": "click",
+  "text": "Boop!"
+ },
+ {
+  "id": "click-004",
+  "ctx": "click",
+  "text": "Hi hi!"
+ },
+ {
+  "id": "click-005",
+  "ctx": "click",
+  "text": "Did you need me?"
+ },
+ {
+  "id": "click-006",
+  "ctx": "click",
+  "text": "Hello there, {name}!"
+ },
+ {
+  "id": "click-007",
+  "ctx": "click",
+  "text": "You rang?"
+ },
+ {
+  "id": "click-008",
+  "ctx": "click",
+  "text": "I'm here, I'm here!"
+ },
+ {
+  "id": "click-009",
+  "ctx": "click",
+  "text": "Hey! That's my web."
+ },
+ {
+  "id": "click-010",
+  "ctx": "click",
+  "text": "What's up?"
+ },
+ {
+  "id": "click-011",
+  "ctx": "click",
+  "text": "Oh! Hi."
+ },
+ {
+  "id": "click-012",
+  "ctx": "click",
+  "text": "*waves*"
+ },
+ {
+  "id": "click-013",
+  "ctx": "click",
+  "text": "At your service, {name}."
+ },
+ {
+  "id": "click-014",
+  "ctx": "click",
+  "text": "Poke received."
+ },
+ {
+  "id": "click-015",
+  "ctx": "click",
+  "text": "Hmm? I was just thinking."
+ },
+ {
+  "id": "click.double-001",
+  "ctx": "click.double",
+  "text": "Aww, thanks!",
+  "anim": "hop"
+ },
+ {
+  "id": "click.double-002",
+  "ctx": "click.double",
+  "text": "Hehe, hearts for you."
+ },
+ {
+  "id": "click.double-003",
+  "ctx": "click.double",
+  "text": "Double tap? I'm flattered.",
+  "anim": "hop"
+ },
+ {
+  "id": "click.double-004",
+  "ctx": "click.double",
+  "text": "You're sweet, {name}."
+ },
+ {
+  "id": "click.double-005",
+  "ctx": "click.double",
+  "text": "Right back at you! ❤️",
+  "anim": "hop"
+ },
+ {
+  "id": "click.double-006",
+  "ctx": "click.double",
+  "text": "Two taps, two hugs."
+ },
+ {
+  "id": "click.many-001",
+  "ctx": "click.many",
+  "text": "Okay okay, I'm awake!",
+  "anim": "hop"
+ },
+ {
+  "id": "click.many-002",
+  "ctx": "click.many",
+  "text": "So many pokes!"
+ },
+ {
+  "id": "click.many-003",
+  "ctx": "click.many",
+  "text": "Hey, I'm ticklish!",
+  "anim": "hop"
+ },
+ {
+  "id": "click.many-004",
+  "ctx": "click.many",
+  "text": "Alright, you've got my attention!"
+ },
+ {
+  "id": "click.many-005",
+  "ctx": "click.many",
+  "text": "Easy there, {name}!",
+  "anim": "hop"
+ },
+ {
+  "id": "click.many-006",
+  "ctx": "click.many",
+  "text": "Poke overload!"
+ },
+ {
+  "id": "monday-001",
+  "ctx": "monday",
+  "text": "New week, {name}. One thing at a time."
+ },
+ {
+  "id": "monday-002",
+  "ctx": "monday",
+  "text": "Monday! We've got this."
+ },
+ {
+  "id": "monday-003",
+  "ctx": "monday",
+  "text": "Fresh week, fresh start."
+ },
+ {
+  "id": "monday-004",
+  "ctx": "monday",
+  "text": "Monday again? Let's make it a good one."
+ },
+ {
+  "id": "monday-005",
+  "ctx": "monday",
+  "text": "Hello Monday, {name}. Easy does it."
+ },
+ {
+  "id": "monday-006",
+  "ctx": "monday",
+  "text": "New week unlocked."
+ },
+ {
+  "id": "friday-001",
+  "ctx": "friday",
+  "text": "Friday! Almost there."
+ },
+ {
+  "id": "friday-002",
+  "ctx": "friday",
+  "text": "Last push, {name}."
+ },
+ {
+  "id": "friday-003",
+  "ctx": "friday",
+  "text": "It's Friday! Finish strong."
+ },
+ {
+  "id": "friday-004",
+  "ctx": "friday",
+  "text": "Friday feelings, {name}?"
+ },
+ {
+  "id": "friday-005",
+  "ctx": "friday",
+  "text": "Weekend is in sight. 🎉"
+ },
+ {
+  "id": "friday-006",
+  "ctx": "friday",
+  "text": "Happy Friday!"
+ },
+ {
+  "id": "dnd.sleep-poke-001",
+  "ctx": "dnd.sleep-poke",
+  "text": "Zzz... five more minutes..."
+ },
+ {
+  "id": "dnd.sleep-poke-002",
+  "ctx": "dnd.sleep-poke",
+  "text": "Mmm... shh..."
+ },
+ {
+  "id": "dnd.sleep-poke-003",
+  "ctx": "dnd.sleep-poke",
+  "text": "Zzz... not now..."
+ },
+ {
+  "id": "dnd.sleep-poke-004",
+  "ctx": "dnd.sleep-poke",
+  "text": "*snore* ...huh?"
+ },
+ {
+  "id": "dnd.sleep-poke-005",
+  "ctx": "dnd.sleep-poke",
+  "text": "Mmh... still napping..."
+ },
+ {
+  "id": "dnd.sleep-poke-006",
+  "ctx": "dnd.sleep-poke",
+  "text": "Zzz... five more..."
+ },
+ {
+  "id": "dnd.enter-001",
+  "ctx": "dnd.enter",
+  "text": "Okay, shh. Wake me when you need me."
+ },
+ {
+  "id": "dnd.enter-002",
+  "ctx": "dnd.enter",
+  "text": "Shh mode on. Sweet dreams to me."
+ },
+ {
+  "id": "dnd.enter-003",
+  "ctx": "dnd.enter",
+  "text": "Going quiet. Nap time!"
+ },
+ {
+  "id": "dnd.enter-004",
+  "ctx": "dnd.enter",
+  "text": "Okay, I'll be quiet."
+ },
+ {
+  "id": "dnd.enter-005",
+  "ctx": "dnd.enter",
+  "text": "Shh it is. Wake me anytime."
+ },
+ {
+  "id": "dnd.enter-006",
+  "ctx": "dnd.enter",
+  "text": "Lights out for me. 🌙"
+ },
+ {
+  "id": "dnd.exit-001",
+  "ctx": "dnd.exit",
+  "text": "I'm up! Missed anything?"
+ },
+ {
+  "id": "dnd.exit-002",
+  "ctx": "dnd.exit",
+  "text": "Back! Did I miss anything?"
+ },
+ {
+  "id": "dnd.exit-003",
+  "ctx": "dnd.exit",
+  "text": "Good nap. I'm here again."
+ },
+ {
+  "id": "dnd.exit-004",
+  "ctx": "dnd.exit",
+  "text": "Awake and ready, {name}!"
+ },
+ {
+  "id": "dnd.exit-005",
+  "ctx": "dnd.exit",
+  "text": "Yawn... okay, I'm back!"
+ },
+ {
+  "id": "dnd.exit-006",
+  "ctx": "dnd.exit",
+  "text": "Hello again! I'm all ears."
+ },
+ {
+  "id": "dnd.already-001",
+  "ctx": "dnd.already",
+  "text": "Already napping."
+ },
+ {
+  "id": "dnd.already-002",
+  "ctx": "dnd.already",
+  "text": "Zzz... still shh."
+ },
+ {
+  "id": "dnd.already-003",
+  "ctx": "dnd.already",
+  "text": "Still quiet, promise."
+ },
+ {
+  "id": "dnd.already-004",
+  "ctx": "dnd.already",
+  "text": "Mm-hm, still napping."
+ },
+ {
+  "id": "dnd.already-005",
+  "ctx": "dnd.already",
+  "text": "Already in shh mode."
+ },
+ {
+  "id": "dnd.already-006",
+  "ctx": "dnd.already",
+  "text": "Shh... I'm still asleep."
+ },
+ {
+  "id": "briefing.closing-001",
+  "ctx": "briefing.closing",
+  "text": "You've got this."
+ },
+ {
+  "id": "briefing.closing-002",
+  "ctx": "briefing.closing",
+  "text": "One step at a time."
+ },
+ {
+  "id": "briefing.closing-003",
+  "ctx": "briefing.closing",
+  "text": "Let's make it a good one."
+ },
+ {
+  "id": "briefing.closing-004",
+  "ctx": "briefing.closing",
+  "text": "I'm here if you need me."
+ },
+ {
+  "id": "briefing.closing-005",
+  "ctx": "briefing.closing",
+  "text": "Small wins count."
+ },
+ {
+  "id": "briefing.closing-006",
+  "ctx": "briefing.closing",
+  "text": "Let's go!"
+ },
+ {
+  "id": "battery.plugged-001",
+  "ctx": "battery.plugged",
+  "text": "Ahh, thank you!",
+  "anim": "hop"
+ },
+ {
+  "id": "battery.plugged-002",
+  "ctx": "battery.plugged",
+  "text": "Energy restored!"
+ },
+ {
+  "id": "battery.plugged-003",
+  "ctx": "battery.plugged",
+  "text": "Power! Much better.",
+  "anim": "hop"
+ },
+ {
+  "id": "battery.plugged-004",
+  "ctx": "battery.plugged",
+  "text": "You're the best."
+ },
+ {
+  "id": "battery.plugged-005",
+  "ctx": "battery.plugged",
+  "text": "Phew, thanks {name}!",
+  "anim": "hop"
+ },
+ {
+  "id": "battery.plugged-006",
+  "ctx": "battery.plugged",
+  "text": "Charging up. Thank you!"
+ },
+ {
+  "id": "battery.charged-001",
+  "ctx": "battery.charged",
+  "text": "You can unplug me now."
+ },
+ {
+  "id": "battery.charged-002",
+  "ctx": "battery.charged",
+  "text": "That's plenty. Unplug whenever you like."
+ },
+ {
+  "id": "battery.charged-003",
+  "ctx": "battery.charged",
+  "text": "All charged up, thanks!"
+ },
+ {
+  "id": "battery.charged-004",
+  "ctx": "battery.charged",
+  "text": "Nice and full. Unplug when you're ready."
+ },
+ {
+  "id": "battery.charged-005",
+  "ctx": "battery.charged",
+  "text": "Good to go, {name}!"
+ },
+ {
+  "id": "battery.charged-006",
+  "ctx": "battery.charged",
+  "text": "Feeling strong. You can pull the plug."
+ },
+ {
+  "id": "headphones.on-001",
+  "ctx": "headphones.on",
+  "text": "Headphones on! Good choice."
+ },
+ {
+  "id": "headphones.on-002",
+  "ctx": "headphones.on",
+  "text": "Ooh, tunes time?"
+ },
+ {
+  "id": "headphones.on-003",
+  "ctx": "headphones.on",
+  "text": "Tuning out the world, {name}?"
+ },
+ {
+  "id": "headphones.on-004",
+  "ctx": "headphones.on",
+  "text": "I'll keep it down."
+ },
+ {
+  "id": "headphones.on-005",
+  "ctx": "headphones.on",
+  "text": "Headphones! Say no more."
+ },
+ {
+  "id": "headphones.on-006",
+  "ctx": "headphones.on",
+  "text": "Cosy ears, {name}."
+ },
+ {
+  "id": "music.start-001",
+  "ctx": "music.start",
+  "text": "Ooh, I like this one."
+ },
+ {
+  "id": "music.start-002",
+  "ctx": "music.start",
+  "text": "Music time!"
+ },
+ {
+  "id": "music.start-003",
+  "ctx": "music.start",
+  "text": "Good vibes only."
+ },
+ {
+  "id": "music.start-004",
+  "ctx": "music.start",
+  "text": "I can't help dancing."
+ },
+ {
+  "id": "music.start-005",
+  "ctx": "music.start",
+  "text": "Turn it up, {name}!"
+ },
+ {
+  "id": "music.start-006",
+  "ctx": "music.start",
+  "text": "My favourite part of the day."
+ },
+ {
+  "id": "rain-001",
+  "ctx": "rain",
+  "text": "Rain today! I've got my umbrella."
+ },
+ {
+  "id": "rain-002",
+  "ctx": "rain",
+  "text": "Splish splash, {name}."
+ },
+ {
+  "id": "rain-003",
+  "ctx": "rain",
+  "text": "Stay dry out there."
+ },
+ {
+  "id": "rain-004",
+  "ctx": "rain",
+  "text": "Umbrella weather. I'm ready."
+ },
+ {
+  "id": "rain-005",
+  "ctx": "rain",
+  "text": "Pitter-patter. Cosy day inside?"
+ },
+ {
+  "id": "rain-006",
+  "ctx": "rain",
+  "text": "Rainy day, {name}. Tea sounds good."
+ },
+ {
+  "id": "cold-001",
+  "ctx": "cold",
+  "text": "Brr! Scarf time."
+ },
+ {
+  "id": "cold-002",
+  "ctx": "cold",
+  "text": "It's chilly, {name}. Cozy mode on."
+ },
+ {
+  "id": "cold-003",
+  "ctx": "cold",
+  "text": "Bundle up out there."
+ },
+ {
+  "id": "cold-004",
+  "ctx": "cold",
+  "text": "Scarf season!"
+ },
+ {
+  "id": "cold-005",
+  "ctx": "cold",
+  "text": "Cold one today. Warm drink?"
+ },
+ {
+  "id": "cold-006",
+  "ctx": "cold",
+  "text": "Chilly! I'm keeping my scarf on, {name}."
+ },
+ {
+  "id": "hot-001",
+  "ctx": "hot",
+  "text": "Sunny and hot! Shades on."
+ },
+ {
+  "id": "hot-002",
+  "ctx": "hot",
+  "text": "Staying cool, {name}."
+ },
+ {
+  "id": "hot-003",
+  "ctx": "hot",
+  "text": "Water break, maybe?"
+ },
+ {
+  "id": "hot-004",
+  "ctx": "hot",
+  "text": "Hot one today. Shade is your friend."
+ },
+ {
+  "id": "hot-005",
+  "ctx": "hot",
+  "text": "Sunglasses weather!"
+ },
+ {
+  "id": "hot-006",
+  "ctx": "hot",
+  "text": "Scorcher, {name}. Drink some water."
+ },
+ {
+  "id": "mood.prompt-001",
+  "ctx": "mood.prompt",
+  "text": "How are you feeling today, {name}?"
+ },
+ {
+  "id": "mood.prompt-002",
+  "ctx": "mood.prompt",
+  "text": "Quick check-in. How's your mood?"
+ },
+ {
+  "id": "mood.prompt-003",
+  "ctx": "mood.prompt",
+  "text": "How's today treating you?"
+ },
+ {
+  "id": "mood.prompt-004",
+  "ctx": "mood.prompt",
+  "text": "One tap: how are you doing, {name}?"
+ },
+ {
+  "id": "mood.prompt-005",
+  "ctx": "mood.prompt",
+  "text": "How's your day feeling so far?"
+ },
+ {
+  "id": "mood.prompt-006",
+  "ctx": "mood.prompt",
+  "text": "Checking in. How are you?"
+ },
+ {
+  "id": "mood.low-001",
+  "ctx": "mood.low",
+  "text": "Thanks for telling me. I'm right here."
+ },
+ {
+  "id": "mood.low-002",
+  "ctx": "mood.low",
+  "text": "Small steps count today, {name}."
+ },
+ {
+  "id": "mood.low-003",
+  "ctx": "mood.low",
+  "text": "I'll keep things quiet today."
+ },
+ {
+  "id": "mood.low-004",
+  "ctx": "mood.low",
+  "text": "Take your time."
+ },
+ {
+  "id": "mood.low-005",
+  "ctx": "mood.low",
+  "text": "That's okay. I'm around."
+ },
+ {
+  "id": "mood.low-006",
+  "ctx": "mood.low",
+  "text": "Rough days pass. I'm here, {name}."
+ },
+ {
+  "id": "mood.low-007",
+  "ctx": "mood.low",
+  "text": "No pressure today."
+ },
+ {
+  "id": "mood.low-008",
+  "ctx": "mood.low",
+  "text": "Thank you for sharing that."
+ },
+ {
+  "id": "mood.mid-001",
+  "ctx": "mood.mid",
+  "text": "Okay is okay. Thanks, {name}."
+ },
+ {
+  "id": "mood.mid-002",
+  "ctx": "mood.mid",
+  "text": "Steady day. That counts."
+ },
+ {
+  "id": "mood.mid-003",
+  "ctx": "mood.mid",
+  "text": "Noted. I'm around if you need me."
+ },
+ {
+  "id": "mood.mid-004",
+  "ctx": "mood.mid",
+  "text": "Middle of the road. Fair enough."
+ },
+ {
+  "id": "mood.mid-005",
+  "ctx": "mood.mid",
+  "text": "An okay day is a fine day, {name}."
+ },
+ {
+  "id": "mood.mid-006",
+  "ctx": "mood.mid",
+  "text": "Got it. Thanks for checking in."
+ },
+ {
+  "id": "mood.high-001",
+  "ctx": "mood.high",
+  "text": "Yay! Love that for you, {name}.",
+  "anim": "cheer"
+ },
+ {
+  "id": "mood.high-002",
+  "ctx": "mood.high",
+  "text": "Good days deserve a little dance."
+ },
+ {
+  "id": "mood.high-003",
+  "ctx": "mood.high",
+  "text": "That makes me happy too!",
+  "anim": "cheer"
+ },
+ {
+  "id": "mood.high-004",
+  "ctx": "mood.high",
+  "text": "Great! Let's keep it rolling, {name}."
+ },
+ {
+  "id": "mood.high-005",
+  "ctx": "mood.high",
+  "text": "Love it. Big day energy!",
+  "anim": "cheer"
+ },
+ {
+  "id": "mood.high-006",
+  "ctx": "mood.high",
+  "text": "Woohoo! Good days are the best days."
+ },
+ {
+  "id": "mood.high-007",
+  "ctx": "mood.high",
+  "text": "That's wonderful, {name}!",
+  "anim": "cheer"
+ },
+ {
+  "id": "mood.high-008",
+  "ctx": "mood.high",
+  "text": "Happy you, happy me."
+ },
+ {
+  "id": "checkin-evening-001",
+  "ctx": "checkin.evening",
+  "text": "Hey {name}! How was your day? 😊"
+ },
+ {
+  "id": "checkin-evening-002",
+  "ctx": "checkin.evening",
+  "text": "Hi, how did today go?"
+ },
+ {
+  "id": "checkin-evening-003",
+  "ctx": "checkin.evening",
+  "text": "Evening! Tell me one good thing from today?"
+ },
+ {
+  "id": "checkin-evening-004",
+  "ctx": "checkin.evening",
+  "text": "How are you feeling after today, {name}?"
+ },
+ {
+  "id": "checkin-evening-005",
+  "ctx": "checkin.evening",
+  "text": "Day's winding down. How did it go?"
+ },
+ {
+  "id": "checkin-evening-006",
+  "ctx": "checkin.evening",
+  "text": "So {name}, what was today like?"
+ }
+]

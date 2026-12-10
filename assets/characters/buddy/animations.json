@@ -1,0 +1,1020 @@
+{
+  "frameWidth": 64,
+  "frameHeight": 64,
+  "columns": 6,
+  "rows": 27,
+  "suits": [
+    "classic",
+    "noir"
+  ],
+  "groundY": 61,
+  "seatY": 52,
+  "head": {
+    "rows": 34,
+    "hangTop": 27,
+    "standTop": 6
+  },
+  "eyes": {
+    "offset": 6,
+    "rows": 18,
+    "half": 17
+  },
+  "pivots": {
+    "swing": [
+      56,
+      4
+    ],
+    "swing_shoot": [
+      56,
+      4
+    ]
+  },
+  "hands": {
+    "swing_shoot": [
+      6,
+      12
+    ]
+  },
+  "hangTopY": 0,
+  "webX": 31,
+  "waterProp": {
+    "hang_bottle": {
+      "shoulder": [
+        50,
+        16
+      ]
+    },
+    "drink": {
+      "shoulder": [
+        50,
+        16
+      ]
+    },
+    "walk_bottle": {
+      "shoulder": [
+        40,
+        41
+      ]
+    },
+    "show_bottle": {
+      "shoulder": [
+        40,
+        40
+      ]
+    }
+  },
+  "propColors": {
+    "classic": {
+      "hang": {
+        "fill": [
+          215,
+          38,
+          61
+        ],
+        "outline": [
+          26,
+          28,
+          25
+        ]
+      },
+      "stand": {
+        "fill": [
+          215,
+          38,
+          61
+        ],
+        "band": [
+          34,
+          81,
+          196
+        ],
+        "outline": [
+          17,
+          17,
+          20
+        ]
+      }
+    },
+    "noir": {
+      "hang": {
+        "fill": [
+          50,
+          45,
+          49
+        ],
+        "outline": [
+          26,
+          28,
+          25
+        ]
+      },
+      "stand": {
+        "fill": [
+          44,
+          44,
+          54
+        ],
+        "band": [
+          200,
+          30,
+          42
+        ],
+        "outline": [
+          17,
+          17,
+          20
+        ]
+      }
+    }
+  },
+  "animations": {
+    "idle": {
+      "row": 0,
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 7,
+          "bottom": 40,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 7,
+          "bottom": 40,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "happy": {
+      "row": 1,
+      "frames": 6,
+      "fps": 9,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 8,
+          "bottom": 41,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 3,
+          "bottom": 36,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 0,
+          "bottom": 33,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 1,
+          "bottom": 34,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 4,
+          "bottom": 37,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 7,
+          "bottom": 40,
+          "upright": true
+        }
+      ]
+    },
+    "thinking": {
+      "row": 2,
+      "frames": 4,
+      "fps": 3,
+      "loop": true,
+      "head": [
+        {
+          "cx": 33,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 33,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 33,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 33,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "sleep": {
+      "row": 3,
+      "frames": 4,
+      "fps": 2,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 8,
+          "bottom": 41,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 8,
+          "bottom": 41,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 9,
+          "bottom": 42,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 9,
+          "bottom": 42,
+          "upright": true
+        }
+      ]
+    },
+    "alert": {
+      "row": 4,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 4,
+          "bottom": 37,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 4,
+          "bottom": 37,
+          "upright": true
+        }
+      ]
+    },
+    "walk": {
+      "row": 5,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "walk_bottle": {
+      "row": 6,
+      "frames": 6,
+      "fps": 10,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "show_bottle": {
+      "row": 7,
+      "frames": 4,
+      "fps": 5,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 4,
+          "bottom": 37,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 5,
+          "bottom": 38,
+          "upright": true
+        }
+      ]
+    },
+    "sit": {
+      "row": 8,
+      "frames": 4,
+      "fps": 2,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 10,
+          "bottom": 43,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 10,
+          "bottom": 43,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 10,
+          "bottom": 43,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 10,
+          "bottom": 43,
+          "upright": true
+        }
+      ]
+    },
+    "hang": {
+      "row": 9,
+      "frames": 6,
+      "fps": 3,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        }
+      ]
+    },
+    "hang_bottle": {
+      "row": 10,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "drink": {
+      "row": 11,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "curious": {
+      "row": 12,
+      "frames": 4,
+      "fps": 3,
+      "loop": true,
+      "head": [
+        {
+          "cx": 31,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 30,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 33,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "work": {
+      "row": 13,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "talk": {
+      "row": 14,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 7,
+          "bottom": 40,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 7,
+          "bottom": 40,
+          "upright": true
+        }
+      ]
+    },
+    "jump": {
+      "row": 15,
+      "frames": 2,
+      "fps": 6,
+      "loop": false,
+      "head": [
+        {
+          "cx": 32,
+          "top": 9,
+          "bottom": 42,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 0,
+          "bottom": 33,
+          "upright": true
+        }
+      ]
+    },
+    "drag": {
+      "row": 16,
+      "frames": 2,
+      "fps": 4,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "hang_happy": {
+      "row": 17,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        }
+      ]
+    },
+    "hang_curious": {
+      "row": 18,
+      "frames": 4,
+      "fps": 3,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        }
+      ]
+    },
+    "hang_alert": {
+      "row": 19,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "hang_think": {
+      "row": 20,
+      "frames": 4,
+      "fps": 3,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        }
+      ]
+    },
+    "hang_sleep": {
+      "row": 21,
+      "frames": 4,
+      "fps": 2,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "hang_talk": {
+      "row": 22,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "hang_sad": {
+      "row": 23,
+      "frames": 4,
+      "fps": 2,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        }
+      ]
+    },
+    "swing": {
+      "row": 24,
+      "frames": 4,
+      "fps": 4,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "swing_shoot": {
+      "row": 25,
+      "frames": 2,
+      "fps": 8,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        },
+        {
+          "cx": 32,
+          "top": 6,
+          "bottom": 39,
+          "upright": true
+        }
+      ]
+    },
+    "hang_laptop": {
+      "row": 26,
+      "frames": 4,
+      "fps": 8,
+      "loop": true,
+      "head": [
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 28,
+          "bottom": 61,
+          "upright": false
+        },
+        {
+          "cx": 32,
+          "top": 27,
+          "bottom": 60,
+          "upright": false
+        }
+      ]
+    }
+  }
+}

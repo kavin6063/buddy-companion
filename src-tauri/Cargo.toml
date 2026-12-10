@@ -1,0 +1,27 @@
+[package]
+name = "buddy"
+version = "2.2.0"
+description = "Personal AI desktop buddy"
+license = "MIT"
+edition = "2021"
+
+[lib]
+name = "buddy_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["macos-private-api", "tray-icon", "image-png"] }
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-notification = "2"
+tauri-plugin-opener = "2"
+tauri-plugin-dialog = "2"
+tauri-plugin-autostart = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+active-win-pos-rs = "0.11"
+mouse_position = "0.1"
+dirs = "6"
+libc = "0.2"
