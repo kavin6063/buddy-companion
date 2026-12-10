@@ -9,7 +9,9 @@
 A little character hangs from a web at the top of your screen, swings across it now and then and reacts to what you do.
 Behind it is a full dashboard for tasks, reminders, alarms, habits and automations, with a chat that runs on a local LLM.
 
+[![CI](https://github.com/kavin6063/buddy-companion/actions/workflows/ci.yml/badge.svg)](https://github.com/kavin6063/buddy-companion/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-e53935.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 ![Platform](https://img.shields.io/badge/platform-macOS%2012%2B-111?logo=apple)
 ![Tauri](https://img.shields.io/badge/Tauri-2-24C8DB?logo=tauri&logoColor=white)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=black)
@@ -22,8 +24,7 @@ Behind it is a full dashboard for tasks, reminders, alarms, habits and automatio
 
 <br />
 
-<img src="docs/screenshots/buddy-classic.png" alt="The buddy hanging from its web with a morning briefing bubble" width="49%" />
-<img src="docs/screenshots/buddy-noir.png" alt="The same buddy in the noir suit" width="49%" />
+<img src="docs/screenshots/demo.gif" alt="Demo: the buddy greets you, shows the briefing, reacts to a poke and swings in with a water-bottle reminder" width="520" />
 
 </div>
 
@@ -73,6 +74,11 @@ Most productivity apps live in a tab you forget to open. Buddy lives **on your d
 ### Switching avatars
 
 Pick a suit in **Settings → Look**. It restyles the desktop character and the whole dashboard at once.
+
+<p align="center">
+  <img src="docs/screenshots/buddy-classic.png" alt="The buddy in the classic suit" width="45%" />
+  <img src="docs/screenshots/buddy-noir.png" alt="The buddy in the noir suit" width="45%" />
+</p>
 
 <table>
   <tr>
@@ -279,12 +285,15 @@ It's unsigned: right-click it and choose **Open**, or run `xattr -dr com.apple.q
 
 ## Contributing
 
-Issues and pull requests are welcome!
+Contributions of all sizes are welcome: bug reports, ideas, docs, sprites and code. 🕷️
 
-1. Fork the repo and create a branch.
-2. Make your change, with tests: Vitest for the webview, pytest for the backend.
-3. Run `npm run verify`. It must pass with zero lint warnings, a clean typecheck and green tests on both the TypeScript and Python sides.
-4. Open a pull request describing what changed and why.
+- Read the **[contributing guide](CONTRIBUTING.md)** for setup, the code layout, coding guidelines and the pull request process.
+- Looking for a place to start? Try an issue labelled [`good first issue`](https://github.com/kavin6063/buddy-companion/labels/good%20first%20issue) or [`help wanted`](https://github.com/kavin6063/buddy-companion/labels/help%20wanted).
+- Questions and ideas go to [Discussions](https://github.com/kavin6063/buddy-companion/discussions); bugs and feature requests to [Issues](https://github.com/kavin6063/buddy-companion/issues/new/choose).
+- Found a security problem? Please report it privately, as described in [SECURITY.md](SECURITY.md).
+- Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+Run `npm run verify` before opening a pull request; CI runs the same checks. Notable changes are listed in the [changelog](CHANGELOG.md).
 
 ## License
 
