@@ -24,13 +24,14 @@ npm run data:restore -- <file>    # put a backup back as the production database
 
 `app:install` refuses to run while an old development build is using `~/.buddy`: quit that `tauri dev` first.
 
-## Releasing a new version (v1 → v2)
+## Upgrading your own installed copy
 
-1. Develop on `main` (or feature branches) with `npm run tauri dev`; it only ever touches `~/.buddy-dev`.
+Public releases follow the checklist in [MAINTAINING.md](../MAINTAINING.md#8-releases): a release pull request, then a `vX.Y.Z` tag that the *Release* workflow turns into a draft GitHub Release. To move your own `/Applications/Buddy.app` and `~/.buddy` to a new version safely:
+
+1. Develop on a branch with `npm run tauri dev`; it only ever touches `~/.buddy-dev`.
 2. Rehearse the upgrade on real data: quit `tauri dev`, `npm run data:dev-from-prod`, start `tauri dev` again. The new migrations run on a fresh copy of production; check that everything is there.
 3. `npm run verify`.
-4. `npm run version:set 2.0.0`, commit, `git tag v2.0.0`.
-5. `npm run app:install`. The production database is backed up, the app is replaced, and on its first start the new version migrates `~/.buddy` forward (taking another backup first, in `~/.buddy/backups/buddy-schema<N>-<time>.db`, newest 5 kept).
+4. Once the release is merged and tagged, check out that tag (or `main`) and run `npm run app:install`. The production database is backed up, the app is replaced, and on its first start the new version migrates `~/.buddy` forward (taking another backup first, in `~/.buddy/backups/buddy-schema<N>-<time>.db`, newest 5 kept).
 
 ### Rolling back
 

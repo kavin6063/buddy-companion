@@ -1,0 +1,51 @@
+# Path-based labels for pull requests, applied by .github/workflows/labeler.yml
+# (actions/labeler@v5 syntax). A PR gets every label whose globs match one of
+# its changed files, so a change can carry more than one area.
+
+"area: overlay":
+  - changed-files:
+      - any-glob-to-any-file:
+          - src/frontend/components/character/**
+          - src/frontend/overlay/**
+          - src/frontend/Overlay.tsx
+          - assets/**
+          - scripts/gen-sprites.mjs
+
+"area: tasks":
+  - changed-files:
+      - any-glob-to-any-file:
+          - src/frontend/components/actions/**
+          - python/buddy/apps/actions/**
+          - python/buddy/domain/actions/**
+
+"area: chat":
+  - changed-files:
+      - any-glob-to-any-file:
+          - src/frontend/components/chat/**
+          - python/buddy/apps/chat/**
+          - python/buddy/domain/chat/**
+
+"area: backend":
+  - changed-files:
+      - any-glob-to-any-file:
+          - python/**
+
+"area: shell":
+  - changed-files:
+      - any-glob-to-any-file:
+          - src-tauri/**
+
+"area: setup":
+  - changed-files:
+      - any-glob-to-any-file:
+          - install.sh
+          - scripts/**
+          - .github/workflows/**
+
+# Docs-only pull requests: every changed file is Markdown or under docs/.
+# (A feature PR that also adds a CHANGELOG.md entry does not get this label.)
+documentation:
+  - changed-files:
+      - any-glob-to-all-files:
+          - "**/*.md"
+          - docs/**

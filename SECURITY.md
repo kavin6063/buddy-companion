@@ -16,7 +16,7 @@ Please include:
 - the steps or a proof of concept to reproduce it,
 - the Buddy version and macOS version you tested on.
 
-You can expect an acknowledgement within a few days. Once the issue is confirmed, we'll work on a fix, agree on a disclosure date with you and credit you in the release notes (unless you'd rather stay anonymous).
+You can expect an acknowledgement within 7 days, and we aim to fix and disclose confirmed issues within 90 days of the report. Once the issue is confirmed, we'll work on a fix, agree on a disclosure date with you and credit you in the release notes (unless you'd rather stay anonymous).
 
 ## Scope
 

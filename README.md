@@ -292,6 +292,7 @@ Contributions of all sizes are welcome: bug reports, ideas, docs, sprites and co
 - Questions and ideas go to [Discussions](https://github.com/kavin6063/buddy-companion/discussions); bugs and feature requests to [Issues](https://github.com/kavin6063/buddy-companion/issues/new/choose).
 - Found a security problem? Please report it privately, as described in [SECURITY.md](SECURITY.md).
 - Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+- Need help? See [SUPPORT.md](SUPPORT.md). How the project is run: [GOVERNANCE.md](GOVERNANCE.md) and the maintainer handbook, [MAINTAINING.md](MAINTAINING.md).
 
 Run `npm run verify` before opening a pull request; CI runs the same checks. Notable changes are listed in the [changelog](CHANGELOG.md).
 

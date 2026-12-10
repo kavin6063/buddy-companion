@@ -4,6 +4,8 @@ Thanks for helping make Buddy better! Bug reports, ideas, docs fixes, new sprite
 
 By taking part you agree to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
 
+Looking for help rather than contributing? See [SUPPORT.md](SUPPORT.md). How decisions are made is in [GOVERNANCE.md](GOVERNANCE.md), and how the repository is run (triage, labels, reviews, releases) is in [MAINTAINING.md](MAINTAINING.md).
+
 ## Ways to contribute
 
 - **Report a bug.** Open an issue with the *Bug report* form. Include your macOS version, how you run Buddy (`tauri dev` or the installed app) and the relevant lines from `~/.buddy/logs/*.jsonl`.
@@ -79,7 +81,7 @@ It must pass. For UI changes, also run the app and check the change works, and a
 
 ## Releases
 
-Maintainers bump the version with `npm run version:set <x.y.z>`, move the *Unreleased* changelog entries under the new version and push a `v<x.y.z>` tag. The *Release* workflow builds the `.dmg` and attaches it to a draft GitHub Release.
+Maintainers bump the version with `npm run version:set <x.y.z>`, move the *Unreleased* changelog entries under the new version and push a `v<x.y.z>` tag. The *Release* workflow builds the `.dmg` and attaches it to a draft GitHub Release. The full checklist is in [MAINTAINING.md](MAINTAINING.md#8-releases).
 
 ## Questions?
 
