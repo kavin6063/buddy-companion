@@ -13,6 +13,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ### Fixed
 - CI now runs on `macos-latest` (the previous runner label is no longer available).
 
+### Security
+- Updated vulnerable dependencies: `cross-spawn` 7.1.2, `react-router` / `react-router-dom` 7.18.7, `minimatch` 11.0.12 (via `typescript-eslint` 8.75), `opentelemetry-api` 1.46.1 and the Rust `cookie` crate 0.18.3.
+
 ## [2.2.0] - 2026-12-10
 
 First public release.
