@@ -37,6 +37,7 @@ from buddy.apps.settings.router import router as settings_router
 from buddy.apps.sync.router import router as sync_router
 from buddy.apps.system import state
 from buddy.apps.system.router import router as system_router
+from buddy.clock import Clock
 from buddy.config import Settings
 from buddy.errors import UpstreamUnavailable
 from buddy.events import BuddyEvent
@@ -107,11 +108,13 @@ async def _preload_model(c: container.Container) -> None:
         log("server", level="warn", msg="model preload failed", model=model, error=str(e))
 
 
-def create_app(settings: Settings, *, port: int = 0, token: str = "", handshake: bool = False) -> FastAPI:
+def create_app(settings: Settings, *, port: int = 0, token: str = "", handshake: bool = False, clock: Clock | None = None) -> FastAPI:
+    """The app. Tests may pass a frozen `clock`; the server itself always runs on the system clock."""
+
     @asynccontextmanager
     async def lifespan(app: FastAPI) -> AsyncIterator[None]:
         log_init(settings.logs_dir)
-        c = container.init(settings)
+        c = container.init(settings, clock=clock)
         version = migrate(c.db, backup_dir=settings.home / "backups")
         fixed = fixup_legacy_rules(c.db, c.config)
         if fixed:

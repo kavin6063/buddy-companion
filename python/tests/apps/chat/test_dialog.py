@@ -3,6 +3,7 @@ tool calls with slots (what the model understood) and chip clicks. No model invo
 
 from __future__ import annotations
 
+from datetime import timedelta
 from typing import Any
 
 import pytest
@@ -180,7 +181,7 @@ class TestTheLoggedFailures:
         r = chat.run("create_task", kind="alarm", when="in 30 seconds")
         assert status(r) == "approved" and r.facts == ["Alarm", "10:00:30 AM"]
         (alarm,) = actions.list_views()
-        assert alarm.type == "alarm" and alarm.next is not None and alarm.next.fire_at == "2026-10-24T04:30:30.000Z"
+        assert alarm.type == "alarm" and alarm.next is not None and alarm.next.fire_at == to_iso(NOW + timedelta(seconds=30))
 
     def test_water_in_two_minutes_gets_a_clean_title(self, chat: Chat, actions: ActionsService, db: Database) -> None:
         set_auto(db)

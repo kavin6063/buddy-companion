@@ -5,7 +5,7 @@ from __future__ import annotations
 
 import tempfile
 from collections.abc import Iterator
-from datetime import UTC, datetime
+from datetime import datetime
 from pathlib import Path
 from typing import Any
 
@@ -13,14 +13,17 @@ import pytest
 from fastapi.testclient import TestClient
 
 from buddy import container
+from buddy.clock import FrozenClock
 from buddy.config import Settings
 from buddy.main import create_app
+from tests.conftest import T0
 from tests.fakes.ollama import ScriptedOllama, call, calls, says
 
 
 @pytest.fixture
 def client() -> Iterator[TestClient]:
-    app = create_app(Settings(home=Path(tempfile.mkdtemp())), token="secret")
+    # a frozen clock: "tomorrow at 6 pm" would become a question if the suite ran just after midnight
+    app = create_app(Settings(home=Path(tempfile.mkdtemp())), token="secret", clock=FrozenClock(T0))
     with TestClient(app, headers={"Authorization": "Bearer secret"}) as c:
         yield c
 
@@ -38,7 +41,7 @@ def send(client: TestClient, text: str) -> dict[str, Any]:
 
 
 def _due_in_seconds(draft: dict[str, Any]) -> float:
-    return (datetime.fromisoformat(str(draft["due"]).replace("Z", "+00:00")) - datetime.now(UTC)).total_seconds()
+    return (datetime.fromisoformat(str(draft["due"]).replace("Z", "+00:00")) - T0).total_seconds()
 
 
 def test_a_message_goes_to_the_model_with_the_prompt_the_context_and_every_tool(client: TestClient, model: ScriptedOllama) -> None:

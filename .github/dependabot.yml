@@ -4,6 +4,11 @@ updates:
     directory: /
     schedule:
       interval: monthly
+    open-pull-requests-limit: 3
+    # major versions are upgraded by hand: they usually need code changes
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       npm-minor-and-patch:
         update-types: [minor, patch]
@@ -11,6 +16,11 @@ updates:
     directory: /src-tauri
     schedule:
       interval: monthly
+    open-pull-requests-limit: 3
+    # major versions are upgraded by hand: they usually need code changes
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       cargo-minor-and-patch:
         update-types: [minor, patch]
@@ -18,6 +28,11 @@ updates:
     directory: /python
     schedule:
       interval: monthly
+    open-pull-requests-limit: 3
+    # major versions are upgraded by hand: they usually need code changes
+    ignore:
+      - dependency-name: "*"
+        update-types: ["version-update:semver-major"]
     groups:
       python-minor-and-patch:
         update-types: [minor, patch]
