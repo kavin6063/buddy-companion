@@ -1,0 +1,52 @@
+name: Close stale issues and pull requests
+
+# Only items labelled "status: needs info" can go stale: the maintainer has
+# asked a question and is waiting for an answer. Everything else is left alone.
+# Any new comment or update removes the stale label (and "status: needs info"
+# with it) and resets the clock.
+
+on:
+  schedule:
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  # actions: write lets actions/stale replace its saved state in the Actions cache.
+  actions: write
+  issues: write
+  pull-requests: write
+
+jobs:
+  stale:
+    name: Mark and close stale items
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/stale@v9
+        with:
+          repo-token: ${{ secrets.GITHUB_TOKEN }}
+          only-labels: "status: needs info"
+          stale-issue-label: stale
+          stale-pr-label: stale
+          # Issues: stale after 30 days without activity, closed 14 days later.
+          days-before-issue-stale: 30
+          days-before-issue-close: 14
+          # Pull requests: stale after 60 days without activity, never closed automatically.
+          days-before-pr-stale: 60
+          days-before-pr-close: -1
+          exempt-issue-labels: "priority: high,security,status: blocked,good first issue,help wanted"
+          exempt-pr-labels: "priority: high,security,status: blocked,good first issue,help wanted"
+          remove-stale-when-updated: true
+          # The author answered: the item now waits on the maintainer, not on them.
+          labels-to-remove-when-unstale: "status: needs info"
+          stale-issue-message: >
+            This issue is waiting for more information and has had no activity for 30 days,
+            so it has been marked as stale. If it is still relevant, please add the requested
+            details or leave a comment and it will stay open. Otherwise it will be closed in 14 days.
+          close-issue-message: >
+            Closing this issue because the information needed to act on it did not arrive.
+            Thank you for reporting it. If you can add the details later, please comment or
+            open a new issue and link this one.
+          stale-pr-message: >
+            This pull request is waiting for changes or answers and has had no activity for
+            60 days, so it has been marked as stale. Push an update or leave a comment to keep
+            it active. It will not be closed automatically.

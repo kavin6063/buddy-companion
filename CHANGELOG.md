@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 ## [Unreleased]
 
 ### Added
+- Maintainer handbook (`MAINTAINING.md`), `GOVERNANCE.md` and `SUPPORT.md`.
+- Repository automation: PR area labels, a welcome for first-time contributors, stale handling for `status: needs info`, CodeQL scanning and label sync from `.github/labels.json`.
 - Contributor guide, code of conduct, security policy, issue and pull request templates.
 - A *Release* workflow: pushing a `v*` tag builds the `.dmg` and attaches it to a draft GitHub Release.
 - README screenshots and a demo GIF.

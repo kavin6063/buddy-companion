@@ -1,0 +1,39 @@
+name: Welcome first-time contributors
+
+# pull_request_target gives the token permission to comment on pull requests
+# from forks. This workflow never checks out or runs pull request code: it only
+# posts a fixed message through the GitHub API.
+
+on:
+  issues:
+    types: [opened]
+  pull_request_target:
+    types: [opened]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  welcome:
+    name: Greet first-time contributors
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/first-interaction@v3
+        with:
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_message: |
+            Thanks for opening your first issue in Buddy, and welcome!
+
+            Please make sure it includes enough detail to act on: what you expected, what happened, your macOS version and the Buddy version. The [contributing guide](https://github.com/kavin6063/buddy-companion/blob/main/CONTRIBUTING.md) explains how issues are handled, and everyone here follows the [Code of Conduct](https://github.com/kavin6063/buddy-companion/blob/main/CODE_OF_CONDUCT.md).
+
+            Buddy is maintained by one person, so a reply may take a few days. A maintainer will get back to you.
+          pr_message: |
+            Thanks for your first pull request to Buddy, and welcome!
+
+            Before it is reviewed, please check that:
+            - `npm run verify` passes locally (lint, typecheck, tests, and the Python checks);
+            - the pull request template is filled in;
+            - the change follows the [contributing guide](https://github.com/kavin6063/buddy-companion/blob/main/CONTRIBUTING.md).
+
+            Everyone here follows the [Code of Conduct](https://github.com/kavin6063/buddy-companion/blob/main/CODE_OF_CONDUCT.md). Buddy is maintained by one person, so a review may take a few days. A maintainer will get back to you.
