@@ -48,7 +48,7 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "react-markdown": "^10.1.0",
-    "react-router-dom": "^7.18.4",
+    "react-router-dom": "^7.18.7",
     "rrule": "^2.8.1",
     "tailwind-merge": "^3.7.0",
     "zod": "^4.6.7",
@@ -66,7 +66,7 @@
     "pngjs": "^7.0.0",
     "tailwindcss": "^4.3.3",
     "typescript": "^5.9.0",
-    "typescript-eslint": "^8.72.0",
+    "typescript-eslint": "^8.75.0",
     "vite": "^8.3.5",
     "vitest": "^5.0.5"
   }
